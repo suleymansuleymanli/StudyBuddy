@@ -1,0 +1,34 @@
+[
+    {
+        "username": "212121",
+        "card_id": 1,
+        "repetition": 1,
+        "interval": 1,
+        "ef": 2.6,
+        "due_date": "2026-01-20"
+    },
+    {
+        "username": "212121",
+        "card_id": 2,
+        "repetition": 1,
+        "interval": 1,
+        "ef": 1.3,
+        "due_date": "2026-01-20"
+    },
+    {
+        "username": "asasa",
+        "card_id": 1,
+        "repetition": 0,
+        "interval": 1,
+        "ef": 2.5,
+        "due_date": "2026-01-19"
+    },
+    {
+        "username": "asasa",
+        "card_id": 2,
+        "repetition": 0,
+        "interval": 1,
+        "ef": 2.5,
+        "due_date": "2026-01-19"
+    }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "card_id": 1,
+    "deck_id": 1,
+    "front": "Python nedir?",
+    "back": "Python bir programlama dilidir."
+  },
+  {
+    "card_id": 2,
+    "deck_id": 1,
+    "front": "if ne işe yarar?",
+    "back": "Kosullu durumlari kontrol eder."
+  }
+]

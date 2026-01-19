@@ -1,0 +1,14 @@
+[
+    {
+        "username": "212121",
+        "card_id": 1,
+        "quantity": 5,
+        "reviewed_at": "2026-01-19T03:47:09.279814"
+    },
+    {
+        "username": "212121",
+        "card_id": 2,
+        "quantity": 21,
+        "reviewed_at": "2026-01-19T03:47:26.188725"
+    }
+]
